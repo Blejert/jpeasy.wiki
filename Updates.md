@@ -4,3 +4,4 @@
 * 0.0.31 added a cookies screen
 * 0.0.4 fixed many bugs associated with sessions, first good version
 * 0.0.5 added set to wrong, ids are shown next to words, bug fixes and tweaks
+* 0.0.51 heiban accents are now shown as lower (with blue color)
